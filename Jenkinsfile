@@ -8,7 +8,7 @@ pipeline {
 		}
 		stage("Build Docker Image") {
                         steps {
-				sh 'Docker build -t cdacgit123/project2:${BUILD_NUMBER} .'
+				sh 'docker build -t cdacgit123/project2:${BUILD_NUMBER} .'
                         }
                 }
 		stage("Login to docker hub") {
